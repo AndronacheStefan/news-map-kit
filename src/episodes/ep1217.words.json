@@ -1,0 +1,1527 @@
+[
+{
+"text": "World",
+"start": 0.0,
+"end": 0.3
+},
+{
+"text": "War?",
+"start": 0.3,
+"end": 0.66
+},
+{
+"text": "This",
+"start": 1.16,
+"end": 1.28
+},
+{
+"text": "is",
+"start": 1.28,
+"end": 1.44
+},
+{
+"text": "how",
+"start": 1.44,
+"end": 1.6
+},
+{
+"text": "it",
+"start": 1.6,
+"end": 1.76
+},
+{
+"text": "starts.",
+"start": 1.76,
+"end": 2.16
+},
+{
+"text": "Iran",
+"start": 2.641,
+"end": 2.801
+},
+{
+"text": "moves",
+"start": 2.801,
+"end": 3.081
+},
+{
+"text": "against",
+"start": 3.081,
+"end": 3.421
+},
+{
+"text": "the",
+"start": 3.421,
+"end": 3.641
+},
+{
+"text": "US",
+"start": 3.641,
+"end": 4.041
+},
+{
+"text": "Navy.",
+"start": 4.141,
+"end": 4.361
+},
+{
+"text": "Missiles",
+"start": 4.804,
+"end": 5.044
+},
+{
+"text": "over",
+"start": 5.044,
+"end": 5.384
+},
+{
+"text": "Kyiv.",
+"start": 5.384,
+"end": 5.724
+},
+{
+"text": "Greenland,",
+"start": 5.99,
+"end": 6.45
+},
+{
+"text": "Ours",
+"start": 6.95,
+"end": 7.13
+},
+{
+"text": "forever.",
+"start": 7.13,
+"end": 7.61
+},
+{
+"text": "Iran's",
+"start": 8.41,
+"end": 8.83
+},
+{
+"text": "security",
+"start": 8.83,
+"end": 9.09
+},
+{
+"text": "chief",
+"start": 9.09,
+"end": 9.53
+},
+{
+"text": "says",
+"start": 9.53,
+"end": 9.77
+},
+{
+"text": "the",
+"start": 9.77,
+"end": 9.93
+},
+{
+"text": "military",
+"start": 9.93,
+"end": 10.33
+},
+{
+"text": "just",
+"start": 10.33,
+"end": 10.73
+},
+{
+"text": "got",
+"start": 10.73,
+"end": 10.99
+},
+{
+"text": "its",
+"start": 10.99,
+"end": 11.17
+},
+{
+"text": "first",
+"start": 11.17,
+"end": 11.47
+},
+{
+"text": "order",
+"start": 11.47,
+"end": 11.83
+},
+{
+"text": "to",
+"start": 11.83,
+"end": 12.07
+},
+{
+"text": "break",
+"start": 12.07,
+"end": 12.33
+},
+{
+"text": "the",
+"start": 12.33,
+"end": 12.53
+},
+{
+"text": "American",
+"start": 12.53,
+"end": 12.97
+},
+{
+"text": "naval",
+"start": 12.97,
+"end": 13.27
+},
+{
+"text": "blockade.",
+"start": 13.27,
+"end": 13.73
+},
+{
+"text": "Only",
+"start": 14.31,
+"end": 14.57
+},
+{
+"text": "the",
+"start": 14.57,
+"end": 14.73
+},
+{
+"text": "first",
+"start": 14.73,
+"end": 15.03
+},
+{
+"text": "step,",
+"start": 15.03,
+"end": 15.41
+},
+{
+"text": "he",
+"start": 15.51,
+"end": 15.67
+},
+{
+"text": "says.",
+"start": 15.67,
+"end": 15.95
+},
+{
+"text": "He",
+"start": 16.47,
+"end": 16.59
+},
+{
+"text": "warns",
+"start": 16.59,
+"end": 16.87
+},
+{
+"text": "Iran",
+"start": 16.87,
+"end": 17.35
+},
+{
+"text": "will",
+"start": 17.35,
+"end": 17.53
+},
+{
+"text": "attack",
+"start": 17.53,
+"end": 17.91
+},
+{
+"text": "US",
+"start": 17.91,
+"end": 18.33
+},
+{
+"text": "warships",
+"start": 18.51,
+"end": 18.73
+},
+{
+"text": "that",
+"start": 18.73,
+"end": 18.97
+},
+{
+"text": "come",
+"start": 18.97,
+"end": 19.17
+},
+{
+"text": "close,",
+"start": 19.17,
+"end": 19.51
+},
+{
+"text": "and",
+"start": 19.87,
+"end": 19.97
+},
+{
+"text": "even",
+"start": 19.97,
+"end": 20.27
+},
+{
+"text": "claims",
+"start": 20.27,
+"end": 20.61
+},
+{
+"text": "Iran",
+"start": 20.61,
+"end": 21.03
+},
+{
+"text": "can",
+"start": 21.03,
+"end": 21.23
+},
+{
+"text": "capture",
+"start": 21.23,
+"end": 21.63
+},
+{
+"text": "American",
+"start": 21.63,
+"end": 22.19
+},
+{
+"text": "jets.",
+"start": 22.19,
+"end": 22.53
+},
+{
+"text": "That",
+"start": 23.15,
+"end": 23.29
+},
+{
+"text": "claim",
+"start": 23.29,
+"end": 23.61
+},
+{
+"text": "is",
+"start": 23.61,
+"end": 23.87
+},
+{
+"text": "unverified.",
+"start": 23.87,
+"end": 24.51
+},
+{
+"text": "And",
+"start": 24.51,
+"end": 25.21
+},
+{
+"text": "Washington",
+"start": 25.21,
+"end": 25.71
+},
+{
+"text": "hasn't",
+"start": 25.71,
+"end": 26.21
+},
+{
+"text": "answered.",
+"start": 26.21,
+"end": 26.61
+},
+{
+"text": "Yet.",
+"start": 27.19,
+"end": 27.35
+},
+{
+"text": "Meanwhile,",
+"start": 29.165,
+"end": 29.165
+},
+{
+"text": "Russia",
+"start": 29.685,
+"end": 29.685
+},
+{
+"text": "fired",
+"start": 29.685,
+"end": 30.085
+},
+{
+"text": "41",
+"start": 30.085,
+"end": 30.665
+},
+{
+"text": "missiles",
+"start": 30.665,
+"end": 31.085
+},
+{
+"text": "and",
+"start": 31.085,
+"end": 31.345
+},
+{
+"text": "over",
+"start": 31.345,
+"end": 31.565
+},
+{
+"text": "100",
+"start": 31.565,
+"end": 31.945
+},
+{
+"text": "drones",
+"start": 31.945,
+"end": 32.465
+},
+{
+"text": "at",
+"start": 32.465,
+"end": 32.645
+},
+{
+"text": "Ukraine",
+"start": 32.645,
+"end": 33.105
+},
+{
+"text": "overnight.",
+"start": 33.105,
+"end": 33.525
+},
+{
+"text": "At",
+"start": 34.173,
+"end": 34.242
+},
+{
+"text": "least",
+"start": 34.262,
+"end": 34.437
+},
+{
+"text": "seven",
+"start": 34.457,
+"end": 34.951
+},
+{
+"text": "dead",
+"start": 34.971,
+"end": 35.288
+},
+{
+"text": "in",
+"start": 35.308,
+"end": 35.483
+},
+{
+"text": "Kyiv",
+"start": 35.503,
+"end": 35.855
+},
+{
+"text": "during",
+"start": 35.875,
+"end": 36.086
+},
+{
+"text": "the",
+"start": 36.106,
+"end": 36.245
+},
+{
+"text": "biggest",
+"start": 36.265,
+"end": 36.582
+},
+{
+"text": "prisoner",
+"start": 36.602,
+"end": 37.007
+},
+{
+"text": "swap",
+"start": 37.027,
+"end": 37.344
+},
+{
+"text": "of",
+"start": 37.364,
+"end": 37.522
+},
+{
+"text": "the",
+"start": 37.542,
+"end": 37.628
+},
+{
+"text": "war,",
+"start": 37.648,
+"end": 38.048
+},
+{
+"text": "while",
+"start": 38.145,
+"end": 38.325
+},
+{
+"text": "Trump's",
+"start": 38.325,
+"end": 38.705
+},
+{
+"text": "envoys",
+"start": 38.705,
+"end": 39.105
+},
+{
+"text": "Witkoff",
+"start": 39.105,
+"end": 39.605
+},
+{
+"text": "and",
+"start": 39.605,
+"end": 39.845
+},
+{
+"text": "Kushner",
+"start": 39.845,
+"end": 40.165
+},
+{
+"text": "were",
+"start": 40.165,
+"end": 40.485
+},
+{
+"text": "heading",
+"start": 40.485,
+"end": 40.685
+},
+{
+"text": "to",
+"start": 40.685,
+"end": 40.905
+},
+{
+"text": "Belarus.",
+"start": 40.905,
+"end": 41.225
+},
+{
+"text": "At",
+"start": 42.705,
+"end": 42.825
+},
+{
+"text": "the",
+"start": 42.825,
+"end": 42.965
+},
+{
+"text": "same",
+"start": 42.965,
+"end": 43.165
+},
+{
+"text": "time,",
+"start": 43.165,
+"end": 43.505
+},
+{
+"text": "in",
+"start": 43.605,
+"end": 43.705
+},
+{
+"text": "Miami,",
+"start": 43.705,
+"end": 44.105
+},
+{
+"text": "Trump",
+"start": 44.605,
+"end": 44.645
+},
+{
+"text": "said",
+"start": 44.645,
+"end": 44.925
+},
+{
+"text": "it",
+"start": 44.925,
+"end": 45.065
+},
+{
+"text": "out",
+"start": 45.065,
+"end": 45.305
+},
+{
+"text": "loud.",
+"start": 45.305,
+"end": 45.665
+},
+{
+"text": "Greenland",
+"start": 46.525,
+"end": 46.525
+},
+{
+"text": "is",
+"start": 46.525,
+"end": 46.805
+},
+{
+"text": "now",
+"start": 46.805,
+"end": 47.125
+},
+{
+"text": "ours.",
+"start": 47.125,
+"end": 47.545
+},
+{
+"text": "We",
+"start": 47.925,
+"end": 48.045
+},
+{
+"text": "have",
+"start": 48.045,
+"end": 48.285
+},
+{
+"text": "it",
+"start": 48.285,
+"end": 48.465
+},
+{
+"text": "forever.",
+"start": 48.465,
+"end": 48.785
+},
+{
+"text": "He",
+"start": 49.425,
+"end": 49.525
+},
+{
+"text": "even",
+"start": 49.525,
+"end": 49.825
+},
+{
+"text": "thanked",
+"start": 49.825,
+"end": 50.205
+},
+{
+"text": "Denmark.",
+"start": 50.205,
+"end": 50.685
+},
+{
+"text": "But",
+"start": 51.245,
+"end": 51.345
+},
+{
+"text": "Denmark",
+"start": 51.345,
+"end": 51.705
+},
+{
+"text": "says",
+"start": 51.705,
+"end": 52.005
+},
+{
+"text": "Greenland",
+"start": 52.005,
+"end": 52.405
+},
+{
+"text": "is",
+"start": 52.405,
+"end": 52.625
+},
+{
+"text": "still",
+"start": 52.625,
+"end": 52.905
+},
+{
+"text": "self-governing.",
+"start": 52.905,
+"end": 53.545
+},
+{
+"text": "So",
+"start": 53.545,
+"end": 54.165
+},
+{
+"text": "did",
+"start": 54.165,
+"end": 54.485
+},
+{
+"text": "Trump",
+"start": 54.485,
+"end": 54.785
+},
+{
+"text": "just",
+"start": 54.785,
+"end": 55.005
+},
+{
+"text": "take",
+"start": 55.005,
+"end": 55.225
+},
+{
+"text": "an",
+"start": 55.225,
+"end": 55.425
+},
+{
+"text": "island",
+"start": 55.425,
+"end": 55.705
+},
+{
+"text": "three",
+"start": 55.705,
+"end": 56.085
+},
+{
+"text": "times",
+"start": 56.085,
+"end": 56.445
+},
+{
+"text": "the",
+"start": 56.445,
+"end": 56.605
+},
+{
+"text": "size",
+"start": 56.605,
+"end": 56.845
+},
+{
+"text": "of",
+"start": 56.845,
+"end": 57.025
+},
+{
+"text": "Texas?",
+"start": 57.025,
+"end": 57.305
+},
+{
+"text": "Or",
+"start": 57.905,
+"end": 58.025
+},
+{
+"text": "is",
+"start": 58.025,
+"end": 58.205
+},
+{
+"text": "Europe",
+"start": 58.205,
+"end": 58.485
+},
+{
+"text": "about",
+"start": 58.485,
+"end": 58.785
+},
+{
+"text": "to",
+"start": 58.785,
+"end": 59.005
+},
+{
+"text": "find",
+"start": 59.005,
+"end": 59.205
+},
+{
+"text": "out",
+"start": 59.205,
+"end": 59.425
+},
+{
+"text": "what",
+"start": 59.425,
+"end": 59.645
+},
+{
+"text": "that",
+"start": 59.645,
+"end": 59.865
+},
+{
+"text": "deal",
+"start": 59.865,
+"end": 60.125
+},
+{
+"text": "really",
+"start": 60.125,
+"end": 60.465
+},
+{
+"text": "means?",
+"start": 60.465,
+"end": 60.985
+},
+{
+"text": "This",
+"start": 62.485,
+"end": 62.525
+},
+{
+"text": "comes",
+"start": 62.525,
+"end": 62.785
+},
+{
+"text": "as",
+"start": 62.785,
+"end": 63.025
+},
+{
+"text": "Putin",
+"start": 63.025,
+"end": 63.305
+},
+{
+"text": "told",
+"start": 63.305,
+"end": 63.605
+},
+{
+"text": "the",
+"start": 63.605,
+"end": 63.765
+},
+{
+"text": "G20",
+"start": 63.765,
+"end": 64.305
+},
+{
+"text": "any",
+"start": 64.305,
+"end": 64.645
+},
+{
+"text": "peace",
+"start": 64.645,
+"end": 64.965
+},
+{
+"text": "deal",
+"start": 64.965,
+"end": 65.265
+},
+{
+"text": "needs",
+"start": 65.265,
+"end": 65.505
+},
+{
+"text": "Ukraine",
+"start": 65.505,
+"end": 66.005
+},
+{
+"text": "to",
+"start": 66.005,
+"end": 66.265
+},
+{
+"text": "prove",
+"start": 66.265,
+"end": 66.565
+},
+{
+"text": "its",
+"start": 66.565,
+"end": 66.745
+},
+{
+"text": "government",
+"start": 66.745,
+"end": 67.065
+},
+{
+"text": "is",
+"start": 67.065,
+"end": 67.325
+},
+{
+"text": "legitimate.",
+"start": 67.325,
+"end": 67.785
+},
+{
+"text": "Trump",
+"start": 68.505,
+"end": 68.585
+},
+{
+"text": "went",
+"start": 68.585,
+"end": 68.785
+},
+{
+"text": "further.",
+"start": 68.785,
+"end": 69.225
+},
+{
+"text": "Zelensky",
+"start": 69.805,
+"end": 70.165
+},
+{
+"text": "should",
+"start": 70.165,
+"end": 70.385
+},
+{
+"text": "step",
+"start": 70.385,
+"end": 70.725
+},
+{
+"text": "down.",
+"start": 70.725,
+"end": 71.165
+},
+{
+"text": "Let",
+"start": 71.625,
+"end": 71.705
+},
+{
+"text": "him",
+"start": 71.705,
+"end": 71.845
+},
+{
+"text": "do",
+"start": 71.845,
+"end": 72.025
+},
+{
+"text": "it.",
+"start": 72.025,
+"end": 72.285
+},
+{
+"text": "Zelensky's",
+"start": 72.745,
+"end": 73.245
+},
+{
+"text": "answer?",
+"start": 73.245,
+"end": 73.465
+},
+{
+"text": "He'll",
+"start": 73.985,
+"end": 74.145
+},
+{
+"text": "go",
+"start": 74.145,
+"end": 74.405
+},
+{
+"text": "if",
+"start": 74.405,
+"end": 74.805
+},
+{
+"text": "Russia",
+"start": 74.805,
+"end": 75.145
+},
+{
+"text": "ends",
+"start": 75.145,
+"end": 75.485
+},
+{
+"text": "the",
+"start": 75.485,
+"end": 75.645
+},
+{
+"text": "war.",
+"start": 75.645,
+"end": 75.925
+},
+{
+"text": "He",
+"start": 76.365,
+"end": 76.485
+},
+{
+"text": "also",
+"start": 76.485,
+"end": 76.685
+},
+{
+"text": "says",
+"start": 76.685,
+"end": 77.005
+},
+{
+"text": "Trump",
+"start": 77.005,
+"end": 77.325
+},
+{
+"text": "asked",
+"start": 77.325,
+"end": 77.645
+},
+{
+"text": "him",
+"start": 77.645,
+"end": 77.785
+},
+{
+"text": "to",
+"start": 77.785,
+"end": 77.945
+},
+{
+"text": "fly",
+"start": 77.945,
+"end": 78.185
+},
+{
+"text": "to",
+"start": 78.185,
+"end": 78.345
+},
+{
+"text": "Moscow",
+"start": 78.345,
+"end": 78.645
+},
+{
+"text": "and",
+"start": 78.645,
+"end": 79.005
+},
+{
+"text": "meet",
+"start": 79.005,
+"end": 79.205
+},
+{
+"text": "Putin.",
+"start": 79.205,
+"end": 79.605
+},
+{
+"text": "He",
+"start": 79.605,
+"end": 80.105
+},
+{
+"text": "refused.",
+"start": 80.105,
+"end": 80.585
+},
+{
+"text": "Instead,",
+"start": 81.465,
+"end": 81.465
+},
+{
+"text": "he's",
+"start": 81.685,
+"end": 81.845
+},
+{
+"text": "flying",
+"start": 81.845,
+"end": 82.045
+},
+{
+"text": "to",
+"start": 82.045,
+"end": 82.245
+},
+{
+"text": "Paris,",
+"start": 82.245,
+"end": 82.605
+},
+{
+"text": "asking",
+"start": 82.885,
+"end": 83.165
+},
+{
+"text": "Macron",
+"start": 83.165,
+"end": 83.565
+},
+{
+"text": "for",
+"start": 83.565,
+"end": 83.865
+},
+{
+"text": "cheaper",
+"start": 83.865,
+"end": 84.145
+},
+{
+"text": "air",
+"start": 84.145,
+"end": 84.405
+},
+{
+"text": "defense",
+"start": 84.405,
+"end": 84.725
+},
+{
+"text": "missiles.",
+"start": 84.725,
+"end": 85.165
+},
+{
+"text": "And",
+"start": 86.527,
+"end": 86.547
+},
+{
+"text": "it's",
+"start": 86.547,
+"end": 86.767
+},
+{
+"text": "not",
+"start": 86.767,
+"end": 86.947
+},
+{
+"text": "just",
+"start": 86.947,
+"end": 87.207
+},
+{
+"text": "Europe.",
+"start": 87.207,
+"end": 87.547
+},
+{
+"text": "Israel's",
+"start": 88.027,
+"end": 88.427
+},
+{
+"text": "new",
+"start": 88.427,
+"end": 88.607
+},
+{
+"text": "government",
+"start": 88.607,
+"end": 88.947
+},
+{
+"text": "under",
+"start": 88.947,
+"end": 89.267
+},
+{
+"text": "Gadi",
+"start": 89.267,
+"end": 89.567
+},
+{
+"text": "Eisenkot",
+"start": 89.567,
+"end": 90.207
+},
+{
+"text": "just",
+"start": 90.207,
+"end": 90.507
+},
+{
+"text": "approved",
+"start": 90.507,
+"end": 90.947
+},
+{
+"text": "its",
+"start": 90.947,
+"end": 91.207
+},
+{
+"text": "first",
+"start": 91.207,
+"end": 91.547
+},
+{
+"text": "strike,",
+"start": 91.547,
+"end": 91.967
+},
+{
+"text": "Hezbollah",
+"start": 92.467,
+"end": 92.707
+},
+{
+"text": "weapons",
+"start": 92.707,
+"end": 93.127
+},
+{
+"text": "sites",
+"start": 93.127,
+"end": 93.487
+},
+{
+"text": "in",
+"start": 93.487,
+"end": 93.727
+},
+{
+"text": "Lebanon's",
+"start": 93.727,
+"end": 94.327
+},
+{
+"text": "Bekaa",
+"start": 94.327,
+"end": 94.547
+},
+{
+"text": "Valley.",
+"start": 94.547,
+"end": 94.907
+},
+{
+"text": "A",
+"start": 95.387,
+"end": 95.527
+},
+{
+"text": "new",
+"start": 95.527,
+"end": 95.747
+},
+{
+"text": "prime",
+"start": 95.747,
+"end": 95.967
+},
+{
+"text": "minister",
+"start": 95.967,
+"end": 96.407
+},
+{
+"text": "and",
+"start": 96.407,
+"end": 96.787
+},
+{
+"text": "the",
+"start": 96.787,
+"end": 96.947
+},
+{
+"text": "bombs",
+"start": 96.947,
+"end": 97.187
+},
+{
+"text": "started",
+"start": 97.187,
+"end": 97.587
+},
+{
+"text": "in",
+"start": 97.587,
+"end": 97.867
+},
+{
+"text": "his",
+"start": 97.867,
+"end": 98.007
+},
+{
+"text": "first",
+"start": 98.007,
+"end": 98.327
+},
+{
+"text": "days.",
+"start": 98.327,
+"end": 98.767
+},
+{
+"text": "All",
+"start": 100.024,
+"end": 100.244
+},
+{
+"text": "while",
+"start": 100.244,
+"end": 100.464
+},
+{
+"text": "Trump",
+"start": 100.464,
+"end": 100.784
+},
+{
+"text": "told",
+"start": 100.784,
+"end": 101.044
+},
+{
+"text": "reporters",
+"start": 101.044,
+"end": 101.524
+},
+{
+"text": "America's",
+"start": 101.524,
+"end": 102.244
+},
+{
+"text": "losses",
+"start": 102.244,
+"end": 102.544
+},
+{
+"text": "in",
+"start": 102.544,
+"end": 102.764
+},
+{
+"text": "the",
+"start": 102.764,
+"end": 102.884
+},
+{
+"text": "Iran",
+"start": 102.884,
+"end": 103.184
+},
+{
+"text": "war",
+"start": 103.184,
+"end": 103.444
+},
+{
+"text": "are",
+"start": 103.444,
+"end": 103.684
+},
+{
+"text": "small.",
+"start": 103.684,
+"end": 104.184
+},
+{
+"text": "18",
+"start": 104.564,
+"end": 105.004
+},
+{
+"text": "US",
+"start": 105.004,
+"end": 105.324
+},
+{
+"text": "deaths",
+"start": 105.324,
+"end": 105.724
+},
+{
+"text": "in",
+"start": 105.724,
+"end": 105.984
+},
+{
+"text": "eight",
+"start": 105.984,
+"end": 106.244
+},
+{
+"text": "months,",
+"start": 106.244,
+"end": 106.604
+},
+{
+"text": "he",
+"start": 106.704,
+"end": 106.784
+},
+{
+"text": "said,",
+"start": 106.784,
+"end": 107.064
+},
+{
+"text": "compared",
+"start": 107.284,
+"end": 107.624
+},
+{
+"text": "to",
+"start": 107.624,
+"end": 107.844
+},
+{
+"text": "Iraq",
+"start": 107.844,
+"end": 108.164
+},
+{
+"text": "and",
+"start": 108.164,
+"end": 108.444
+},
+{
+"text": "Vietnam.",
+"start": 108.444,
+"end": 108.824
+},
+{
+"text": "Iran",
+"start": 110.149,
+"end": 110.549
+},
+{
+"text": "against",
+"start": 110.549,
+"end": 110.949
+},
+{
+"text": "the",
+"start": 110.949,
+"end": 111.169
+},
+{
+"text": "US",
+"start": 111.169,
+"end": 111.509
+},
+{
+"text": "Navy.",
+"start": 111.509,
+"end": 111.989
+},
+{
+"text": "Missiles",
+"start": 112.469,
+"end": 112.709
+},
+{
+"text": "over",
+"start": 112.709,
+"end": 113.029
+},
+{
+"text": "Kyiv.",
+"start": 113.029,
+"end": 113.529
+},
+{
+"text": "Greenland",
+"start": 113.869,
+"end": 114.249
+},
+{
+"text": "ours",
+"start": 114.249,
+"end": 114.849
+},
+{
+"text": "forever.",
+"start": 114.849,
+"end": 115.369
+},
+{
+"text": "Who",
+"start": 115.949,
+"end": 116.069
+},
+{
+"text": "blinks",
+"start": 116.069,
+"end": 116.309
+},
+{
+"text": "first?",
+"start": 116.309,
+"end": 116.649
+},
+{
+"text": "Tell",
+"start": 117.189,
+"end": 117.289
+},
+{
+"text": "me",
+"start": 117.289,
+"end": 117.429
+},
+{
+"text": "in",
+"start": 117.429,
+"end": 117.509
+},
+{
+"text": "the",
+"start": 117.509,
+"end": 117.629
+},
+{
+"text": "comments.",
+"start": 117.629,
+"end": 117.909
+}
+]

@@ -1,0 +1,1192 @@
+[
+{
+"text": "This",
+"start": 0.0,
+"end": 0.24
+},
+{
+"text": "is",
+"start": 0.24,
+"end": 0.4
+},
+{
+"text": "what",
+"start": 0.4,
+"end": 0.56
+},
+{
+"text": "happened",
+"start": 0.56,
+"end": 0.92
+},
+{
+"text": "in",
+"start": 0.92,
+"end": 1.12
+},
+{
+"text": "the",
+"start": 1.12,
+"end": 1.22
+},
+{
+"text": "last",
+"start": 1.22,
+"end": 1.48
+},
+{
+"text": "24",
+"start": 1.48,
+"end": 2.0
+},
+{
+"text": "hours.",
+"start": 2.0,
+"end": 2.46
+},
+{
+"text": "Putin",
+"start": 3.18,
+"end": 3.48
+},
+{
+"text": "has",
+"start": 3.18,
+"end": 3.46
+},
+{
+"text": "signed",
+"start": 3.46,
+"end": 3.72
+},
+{
+"text": "a",
+"start": 3.72,
+"end": 3.86
+},
+{
+"text": "decree",
+"start": 3.86,
+"end": 4.24
+},
+{
+"text": "growing",
+"start": 4.24,
+"end": 4.72
+},
+{
+"text": "Russia's",
+"start": 4.72,
+"end": 5.2
+},
+{
+"text": "army",
+"start": 5.2,
+"end": 5.44
+},
+{
+"text": "to",
+"start": 5.44,
+"end": 5.68
+},
+{
+"text": "over",
+"start": 5.68,
+"end": 5.96
+},
+{
+"text": "one",
+"start": 5.96,
+"end": 6.26
+},
+{
+"text": "and",
+"start": 6.26,
+"end": 6.38
+},
+{
+"text": "a",
+"start": 6.38,
+"end": 6.48
+},
+{
+"text": "half",
+"start": 6.48,
+"end": 6.7
+},
+{
+"text": "million",
+"start": 6.7,
+"end": 7.16
+},
+{
+"text": "personnel,",
+"start": 7.16,
+"end": 7.78
+},
+{
+"text": "with",
+"start": 8.06,
+"end": 8.34
+},
+{
+"text": "thousands",
+"start": 8.34,
+"end": 8.84
+},
+{
+"text": "more",
+"start": 8.84,
+"end": 9.2
+},
+{
+"text": "troops",
+"start": 9.2,
+"end": 9.52
+},
+{
+"text": "heading",
+"start": 9.52,
+"end": 9.74
+},
+{
+"text": "to",
+"start": 9.74,
+"end": 9.96
+},
+{
+"text": "bases",
+"start": 9.96,
+"end": 10.24
+},
+{
+"text": "near",
+"start": 10.24,
+"end": 10.56
+},
+{
+"text": "NATO's",
+"start": 10.56,
+"end": 11.0
+},
+{
+"text": "border.",
+"start": 11.0,
+"end": 11.28
+},
+{
+"text": "A",
+"start": 11.8,
+"end": 11.94
+},
+{
+"text": "think",
+"start": 11.94,
+"end": 12.18
+},
+{
+"text": "tank",
+"start": 12.18,
+"end": 12.42
+},
+{
+"text": "warns",
+"start": 12.42,
+"end": 12.74
+},
+{
+"text": "Russia",
+"start": 12.74,
+"end": 13.2
+},
+{
+"text": "is",
+"start": 13.2,
+"end": 13.46
+},
+{
+"text": "already",
+"start": 13.46,
+"end": 14.02
+},
+{
+"text": "at",
+"start": 14.02,
+"end": 14.3
+},
+{
+"text": "war",
+"start": 14.3,
+"end": 14.56
+},
+{
+"text": "with",
+"start": 14.56,
+"end": 14.76
+},
+{
+"text": "Europe.",
+"start": 14.76,
+"end": 15.12
+},
+{
+"text": "Across",
+"start": 15.6,
+"end": 15.88
+},
+{
+"text": "the",
+"start": 15.88,
+"end": 16.12
+},
+{
+"text": "border,",
+"start": 16.12,
+"end": 16.42
+},
+{
+"text": "NATO",
+"start": 16.88,
+"end": 17.02
+},
+{
+"text": "member",
+"start": 17.02,
+"end": 17.28
+},
+{
+"text": "Romania",
+"start": 17.28,
+"end": 17.76
+},
+{
+"text": "says",
+"start": 17.76,
+"end": 18.2
+},
+{
+"text": "Russian",
+"start": 18.2,
+"end": 18.64
+},
+{
+"text": "drones",
+"start": 18.64,
+"end": 19.0
+},
+{
+"text": "have",
+"start": 19.0,
+"end": 19.24
+},
+{
+"text": "struck",
+"start": 19.24,
+"end": 19.54
+},
+{
+"text": "three",
+"start": 19.54,
+"end": 19.94
+},
+{
+"text": "cargo",
+"start": 19.94,
+"end": 20.38
+},
+{
+"text": "ships",
+"start": 20.38,
+"end": 20.7
+},
+{
+"text": "in",
+"start": 20.7,
+"end": 20.88
+},
+{
+"text": "the",
+"start": 20.88,
+"end": 21.0
+},
+{
+"text": "Black",
+"start": 21.0,
+"end": 21.22
+},
+{
+"text": "Sea,",
+"start": 21.22,
+"end": 21.54
+},
+{
+"text": "the",
+"start": 21.94,
+"end": 22.04
+},
+{
+"text": "latest",
+"start": 22.04,
+"end": 22.34
+},
+{
+"text": "in",
+"start": 22.34,
+"end": 22.58
+},
+{
+"text": "a",
+"start": 22.58,
+"end": 22.7
+},
+{
+"text": "string",
+"start": 22.7,
+"end": 22.98
+},
+{
+"text": "of",
+"start": 22.98,
+"end": 23.1
+},
+{
+"text": "attacks",
+"start": 23.1,
+"end": 23.44
+},
+{
+"text": "on",
+"start": 23.44,
+"end": 23.68
+},
+{
+"text": "shipping",
+"start": 23.68,
+"end": 24.0
+},
+{
+"text": "near",
+"start": 24.0,
+"end": 24.24
+},
+{
+"text": "its",
+"start": 24.24,
+"end": 24.44
+},
+{
+"text": "coast.",
+"start": 24.44,
+"end": 24.74
+},
+{
+"text": "Over",
+"start": 24.74,
+"end": 25.46
+},
+{
+"text": "in",
+"start": 25.46,
+"end": 25.66
+},
+{
+"text": "occupied",
+"start": 25.66,
+"end": 26.16
+},
+{
+"text": "Ukraine,",
+"start": 26.16,
+"end": 26.64
+},
+{
+"text": "Moscow",
+"start": 27.2,
+"end": 27.32
+},
+{
+"text": "is",
+"start": 27.32,
+"end": 27.58
+},
+{
+"text": "now",
+"start": 27.58,
+"end": 27.8
+},
+{
+"text": "reporting",
+"start": 27.8,
+"end": 28.22
+},
+{
+"text": "blackouts",
+"start": 28.22,
+"end": 28.9
+},
+{
+"text": "across",
+"start": 28.9,
+"end": 29.3
+},
+{
+"text": "the",
+"start": 29.3,
+"end": 29.56
+},
+{
+"text": "regions",
+"start": 29.56,
+"end": 29.86
+},
+{
+"text": "it",
+"start": 29.86,
+"end": 30.06
+},
+{
+"text": "annexed.",
+"start": 30.06,
+"end": 30.5
+},
+{
+"text": "And",
+"start": 31.1,
+"end": 31.16
+},
+{
+"text": "in",
+"start": 31.16,
+"end": 31.3
+},
+{
+"text": "London,",
+"start": 31.3,
+"end": 31.64
+},
+{
+"text": "Zelensky's",
+"start": 32.1,
+"end": 32.58
+},
+{
+"text": "biggest",
+"start": 32.58,
+"end": 32.9
+},
+{
+"text": "political",
+"start": 32.9,
+"end": 33.36
+},
+{
+"text": "rival,",
+"start": 33.36,
+"end": 33.82
+},
+{
+"text": "former",
+"start": 34.2,
+"end": 34.34
+},
+{
+"text": "army",
+"start": 34.34,
+"end": 34.72
+},
+{
+"text": "chief",
+"start": 34.72,
+"end": 34.98
+},
+{
+"text": "Valerii",
+"start": 34.98,
+"end": 35.42
+},
+{
+"text": "Zaluzhnyi,",
+"start": 35.42,
+"end": 36.0
+},
+{
+"text": "has",
+"start": 36.18,
+"end": 36.38
+},
+{
+"text": "quit",
+"start": 36.38,
+"end": 36.78
+},
+{
+"text": "as",
+"start": 36.78,
+"end": 37.02
+},
+{
+"text": "Ukraine's",
+"start": 37.02,
+"end": 37.54
+},
+{
+"text": "ambassador",
+"start": 37.54,
+"end": 37.88
+},
+{
+"text": "in",
+"start": 37.88,
+"end": 38.28
+},
+{
+"text": "a",
+"start": 38.28,
+"end": 38.42
+},
+{
+"text": "surprise",
+"start": 38.42,
+"end": 38.86
+},
+{
+"text": "move.",
+"start": 38.86,
+"end": 39.28
+},
+{
+"text": "Across",
+"start": 39.78,
+"end": 40.04
+},
+{
+"text": "the",
+"start": 40.04,
+"end": 40.26
+},
+{
+"text": "Atlantic,",
+"start": 40.26,
+"end": 40.7
+},
+{
+"text": "the",
+"start": 41.06,
+"end": 41.1
+},
+{
+"text": "U.S.",
+"start": 41.1,
+"end": 41.48
+},
+{
+"text": "Justice",
+"start": 41.66,
+"end": 41.86
+},
+{
+"text": "Department",
+"start": 41.86,
+"end": 42.32
+},
+{
+"text": "says",
+"start": 42.32,
+"end": 42.62
+},
+{
+"text": "two",
+"start": 42.62,
+"end": 43.0
+},
+{
+"text": "navy",
+"start": 43.0,
+"end": 43.36
+},
+{
+"text": "employees",
+"start": 43.36,
+"end": 43.9
+},
+{
+"text": "sold",
+"start": 43.9,
+"end": 44.26
+},
+{
+"text": "top",
+"start": 44.26,
+"end": 44.64
+},
+{
+"text": "security",
+"start": 44.64,
+"end": 45.18
+},
+{
+"text": "clearances",
+"start": 45.18,
+"end": 45.62
+},
+{
+"text": "to",
+"start": 45.62,
+"end": 45.9
+},
+{
+"text": "more",
+"start": 45.9,
+"end": 46.08
+},
+{
+"text": "than",
+"start": 46.08,
+"end": 46.3
+},
+{
+"text": "1,000",
+"start": 46.3,
+"end": 47.06
+},
+{
+"text": "people,",
+"start": 47.06,
+"end": 47.5
+},
+{
+"text": "with",
+"start": 47.8,
+"end": 47.92
+},
+{
+"text": "about",
+"start": 47.92,
+"end": 48.16
+},
+{
+"text": "240",
+"start": 48.16,
+"end": 48.96
+},
+{
+"text": "using",
+"start": 48.96,
+"end": 49.46
+},
+{
+"text": "them",
+"start": 49.46,
+"end": 49.72
+},
+{
+"text": "inside",
+"start": 49.72,
+"end": 50.26
+},
+{
+"text": "government",
+"start": 50.26,
+"end": 50.66
+},
+{
+"text": "roles.",
+"start": 50.66,
+"end": 51.06
+},
+{
+"text": "Further",
+"start": 51.06,
+"end": 51.84
+},
+{
+"text": "south,",
+"start": 51.84,
+"end": 52.26
+},
+{
+"text": "Argentina's",
+"start": 53.06,
+"end": 53.32
+},
+{
+"text": "lawmakers",
+"start": 53.32,
+"end": 53.66
+},
+{
+"text": "have",
+"start": 53.66,
+"end": 54.02
+},
+{
+"text": "backed",
+"start": 54.02,
+"end": 54.28
+},
+{
+"text": "a",
+"start": 54.28,
+"end": 54.44
+},
+{
+"text": "new",
+"start": 54.44,
+"end": 54.66
+},
+{
+"text": "Falklands",
+"start": 54.66,
+"end": 55.22
+},
+{
+"text": "sovereignty",
+"start": 55.22,
+"end": 55.68
+},
+{
+"text": "law,",
+"start": 55.68,
+"end": 56.12
+},
+{
+"text": "as",
+"start": 56.3,
+"end": 56.44
+},
+{
+"text": "one",
+"start": 56.44,
+"end": 56.7
+},
+{
+"text": "MP,",
+"start": 56.7,
+"end": 57.08
+},
+{
+"text": "a",
+"start": 57.36,
+"end": 57.48
+},
+{
+"text": "veteran",
+"start": 57.48,
+"end": 57.68
+},
+{
+"text": "of",
+"start": 57.68,
+"end": 57.94
+},
+{
+"text": "the",
+"start": 57.94,
+"end": 58.04
+},
+{
+"text": "1982",
+"start": 58.04,
+"end": 58.6
+},
+{
+"text": "war,",
+"start": 58.6,
+"end": 59.18
+},
+{
+"text": "ripped",
+"start": 59.42,
+"end": 59.74
+},
+{
+"text": "up",
+"start": 59.74,
+"end": 59.96
+},
+{
+"text": "the",
+"start": 59.96,
+"end": 60.14
+},
+{
+"text": "British",
+"start": 60.14,
+"end": 60.42
+},
+{
+"text": "flag",
+"start": 60.42,
+"end": 60.78
+},
+{
+"text": "in",
+"start": 60.78,
+"end": 61.04
+},
+{
+"text": "parliament.",
+"start": 61.04,
+"end": 61.34
+},
+{
+"text": "Over",
+"start": 61.92,
+"end": 62.14
+},
+{
+"text": "in",
+"start": 62.14,
+"end": 62.3
+},
+{
+"text": "Asia,",
+"start": 62.3,
+"end": 62.68
+},
+{
+"text": "Trump",
+"start": 63.14,
+"end": 63.18
+},
+{
+"text": "has",
+"start": 63.18,
+"end": 63.36
+},
+{
+"text": "told",
+"start": 63.36,
+"end": 63.6
+},
+{
+"text": "South",
+"start": 63.6,
+"end": 63.94
+},
+{
+"text": "Korea's",
+"start": 63.94,
+"end": 64.54
+},
+{
+"text": "president",
+"start": 64.54,
+"end": 64.82
+},
+{
+"text": "that",
+"start": 64.82,
+"end": 65.1
+},
+{
+"text": "U.S.",
+"start": 65.1,
+"end": 65.5
+},
+{
+"text": "troops",
+"start": 65.78,
+"end": 65.82
+},
+{
+"text": "will",
+"start": 65.82,
+"end": 66.06
+},
+{
+"text": "be",
+"start": 66.06,
+"end": 66.22
+},
+{
+"text": "pulled",
+"start": 66.22,
+"end": 66.48
+},
+{
+"text": "out",
+"start": 66.48,
+"end": 66.82
+},
+{
+"text": "unless",
+"start": 66.82,
+"end": 67.16
+},
+{
+"text": "Seoul",
+"start": 67.16,
+"end": 67.52
+},
+{
+"text": "cuts",
+"start": 67.52,
+"end": 67.84
+},
+{
+"text": "its",
+"start": 67.84,
+"end": 68.06
+},
+{
+"text": "trade",
+"start": 68.06,
+"end": 68.36
+},
+{
+"text": "surplus",
+"start": 68.36,
+"end": 68.82
+},
+{
+"text": "and",
+"start": 68.82,
+"end": 69.32
+},
+{
+"text": "says",
+"start": 69.32,
+"end": 69.5
+},
+{
+"text": "he",
+"start": 69.5,
+"end": 69.68
+},
+{
+"text": "plans",
+"start": 69.68,
+"end": 69.94
+},
+{
+"text": "to",
+"start": 69.94,
+"end": 70.18
+},
+{
+"text": "meet",
+"start": 70.18,
+"end": 70.4
+},
+{
+"text": "Kim",
+"start": 70.4,
+"end": 70.7
+},
+{
+"text": "Jong-un",
+"start": 70.7,
+"end": 71.16
+},
+{
+"text": "next",
+"start": 71.16,
+"end": 71.46
+},
+{
+"text": "year.",
+"start": 71.46,
+"end": 71.82
+},
+{
+"text": "Finally,",
+"start": 72.3,
+"end": 72.58
+},
+{
+"text": "Japan",
+"start": 73.0,
+"end": 73.3
+},
+{
+"text": "has",
+"start": 73.3,
+"end": 73.54
+},
+{
+"text": "issued",
+"start": 73.54,
+"end": 73.88
+},
+{
+"text": "a",
+"start": 73.88,
+"end": 74.12
+},
+{
+"text": "mega-quake",
+"start": 74.12,
+"end": 74.82
+},
+{
+"text": "warning",
+"start": 74.82,
+"end": 75.14
+},
+{
+"text": "after",
+"start": 75.14,
+"end": 75.54
+},
+{
+"text": "a",
+"start": 75.54,
+"end": 75.76
+},
+{
+"text": "7.2",
+"start": 75.76,
+"end": 76.6
+},
+{
+"text": "magnitude",
+"start": 76.6,
+"end": 77.08
+},
+{
+"text": "earthquake",
+"start": 77.08,
+"end": 77.66
+},
+{
+"text": "off",
+"start": 77.66,
+"end": 77.94
+},
+{
+"text": "Hokkaido,",
+"start": 77.94,
+"end": 78.5
+},
+{
+"text": "telling",
+"start": 78.5,
+"end": 79.04
+},
+{
+"text": "people",
+"start": 79.04,
+"end": 79.38
+},
+{
+"text": "in",
+"start": 79.38,
+"end": 79.66
+},
+{
+"text": "182",
+"start": 79.66,
+"end": 80.5
+},
+{
+"text": "municipalities",
+"start": 80.5,
+"end": 81.36
+},
+{
+"text": "to",
+"start": 81.36,
+"end": 81.86
+},
+{
+"text": "prepare",
+"start": 81.86,
+"end": 82.22
+},
+{
+"text": "to",
+"start": 82.22,
+"end": 82.46
+},
+{
+"text": "evacuate.",
+"start": 82.46,
+"end": 83.02
+},
+{
+"text": "So",
+"start": 83.5,
+"end": 83.8
+},
+{
+"text": "which",
+"start": 83.8,
+"end": 84.06
+},
+{
+"text": "one",
+"start": 84.06,
+"end": 84.3
+},
+{
+"text": "starts",
+"start": 84.3,
+"end": 84.6
+},
+{
+"text": "the",
+"start": 84.6,
+"end": 84.78
+},
+{
+"text": "next",
+"start": 84.78,
+"end": 84.94
+},
+{
+"text": "big",
+"start": 84.94,
+"end": 85.12
+},
+{
+"text": "war?",
+"start": 85.12,
+"end": 85.42
+},
+{
+"text": "Tell",
+"start": 85.96,
+"end": 86.04
+},
+{
+"text": "me",
+"start": 86.04,
+"end": 86.18
+},
+{
+"text": "in",
+"start": 86.18,
+"end": 86.26
+},
+{
+"text": "the",
+"start": 86.26,
+"end": 86.36
+},
+{
+"text": "comments,",
+"start": 86.36,
+"end": 86.68
+},
+{
+"text": "and",
+"start": 86.98,
+"end": 87.18
+},
+{
+"text": "follow",
+"start": 87.18,
+"end": 87.44
+},
+{
+"text": "for",
+"start": 87.44,
+"end": 87.66
+},
+{
+"text": "more.",
+"start": 87.66,
+"end": 87.86
+}
+]

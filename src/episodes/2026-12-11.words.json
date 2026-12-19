@@ -1,0 +1,1962 @@
+[
+{
+"text": "World",
+"start": 0.0,
+"end": 0.34
+},
+{
+"text": "War",
+"start": 0.34,
+"end": 0.52
+},
+{
+"text": "Three",
+"start": 0.52,
+"end": 0.84
+},
+{
+"text": "may",
+"start": 0.84,
+"end": 1.04
+},
+{
+"text": "have",
+"start": 1.04,
+"end": 1.22
+},
+{
+"text": "already",
+"start": 1.22,
+"end": 1.64
+},
+{
+"text": "started,",
+"start": 1.64,
+"end": 2.14
+},
+{
+"text": "and",
+"start": 2.5,
+"end": 2.62
+},
+{
+"text": "most",
+"start": 2.62,
+"end": 2.82
+},
+{
+"text": "people",
+"start": 2.82,
+"end": 3.12
+},
+{
+"text": "haven't",
+"start": 3.12,
+"end": 3.54
+},
+{
+"text": "even",
+"start": 3.54,
+"end": 3.78
+},
+{
+"text": "noticed.",
+"start": 3.78,
+"end": 4.14
+},
+{
+"text": "Last",
+"start": 4.88,
+"end": 5.04
+},
+{
+"text": "night,",
+"start": 5.04,
+"end": 5.36
+},
+{
+"text": "Russia",
+"start": 5.64,
+"end": 5.82
+},
+{
+"text": "fired",
+"start": 5.82,
+"end": 6.16
+},
+{
+"text": "dozens",
+"start": 6.16,
+"end": 6.5
+},
+{
+"text": "of",
+"start": 6.5,
+"end": 6.82
+},
+{
+"text": "missiles",
+"start": 6.82,
+"end": 7.08
+},
+{
+"text": "and",
+"start": 7.08,
+"end": 7.34
+},
+{
+"text": "over",
+"start": 7.34,
+"end": 7.56
+},
+{
+"text": "150",
+"start": 7.56,
+"end": 8.38
+},
+{
+"text": "drones",
+"start": 8.38,
+"end": 8.9
+},
+{
+"text": "at",
+"start": 8.9,
+"end": 9.12
+},
+{
+"text": "Ukraine.",
+"start": 9.12,
+"end": 9.52
+},
+{
+"text": "Hackers",
+"start": 10.14,
+"end": 10.4
+},
+{
+"text": "knocked",
+"start": 10.4,
+"end": 10.66
+},
+{
+"text": "out",
+"start": 10.66,
+"end": 10.88
+},
+{
+"text": "government",
+"start": 10.88,
+"end": 11.2
+},
+{
+"text": "websites",
+"start": 11.2,
+"end": 11.66
+},
+{
+"text": "in",
+"start": 11.66,
+"end": 11.96
+},
+{
+"text": "17",
+"start": 11.96,
+"end": 12.62
+},
+{
+"text": "American",
+"start": 12.62,
+"end": 13.0
+},
+{
+"text": "states.",
+"start": 13.0,
+"end": 13.44
+},
+{
+"text": "And",
+"start": 13.92,
+"end": 14.08
+},
+{
+"text": "Trump",
+"start": 14.08,
+"end": 14.38
+},
+{
+"text": "has",
+"start": 14.38,
+"end": 14.58
+},
+{
+"text": "threatened",
+"start": 14.58,
+"end": 14.84
+},
+{
+"text": "to",
+"start": 14.84,
+"end": 15.06
+},
+{
+"text": "pull",
+"start": 15.06,
+"end": 15.26
+},
+{
+"text": "U.S.",
+"start": 15.26,
+"end": 15.66
+},
+{
+"text": "troops",
+"start": 15.82,
+"end": 15.9
+},
+{
+"text": "out",
+"start": 15.9,
+"end": 16.22
+},
+{
+"text": "of",
+"start": 16.22,
+"end": 16.36
+},
+{
+"text": "Europe",
+"start": 16.36,
+"end": 16.64
+},
+{
+"text": "with",
+"start": 16.64,
+"end": 17.06
+},
+{
+"text": "a",
+"start": 17.06,
+"end": 17.2
+},
+{
+"text": "deadline",
+"start": 17.2,
+"end": 17.56
+},
+{
+"text": "at",
+"start": 17.56,
+"end": 17.84
+},
+{
+"text": "midnight",
+"start": 17.84,
+"end": 18.3
+},
+{
+"text": "tonight.",
+"start": 18.3,
+"end": 18.7
+},
+{
+"text": "It",
+"start": 19.42,
+"end": 19.54
+},
+{
+"text": "started",
+"start": 19.54,
+"end": 19.88
+},
+{
+"text": "at",
+"start": 19.88,
+"end": 20.2
+},
+{
+"text": "six",
+"start": 20.2,
+"end": 20.54
+},
+{
+"text": "p.m.",
+"start": 20.54,
+"end": 20.96
+},
+{
+"text": "Missiles",
+"start": 21.46,
+"end": 21.74
+},
+{
+"text": "and",
+"start": 21.74,
+"end": 21.94
+},
+{
+"text": "drones",
+"start": 21.94,
+"end": 22.24
+},
+{
+"text": "took",
+"start": 22.24,
+"end": 22.5
+},
+{
+"text": "off",
+"start": 22.5,
+"end": 22.74
+},
+{
+"text": "from",
+"start": 22.74,
+"end": 22.9
+},
+{
+"text": "Rostov,",
+"start": 22.9,
+"end": 23.44
+},
+{
+"text": "Bryansk,",
+"start": 23.76,
+"end": 24.02
+},
+{
+"text": "and",
+"start": 24.18,
+"end": 24.4
+},
+{
+"text": "Crimea,",
+"start": 24.4,
+"end": 24.72
+},
+{
+"text": "aimed",
+"start": 25.06,
+"end": 25.18
+},
+{
+"text": "at",
+"start": 25.18,
+"end": 25.48
+},
+{
+"text": "Kyiv",
+"start": 25.48,
+"end": 25.6
+},
+{
+"text": "and",
+"start": 25.6,
+"end": 25.92
+},
+{
+"text": "12",
+"start": 25.92,
+"end": 26.28
+},
+{
+"text": "regions.",
+"start": 26.28,
+"end": 26.7
+},
+{
+"text": "Ukraine",
+"start": 26.7,
+"end": 27.58
+},
+{
+"text": "says",
+"start": 27.58,
+"end": 27.82
+},
+{
+"text": "it",
+"start": 27.82,
+"end": 27.98
+},
+{
+"text": "shot",
+"start": 27.98,
+"end": 28.24
+},
+{
+"text": "down",
+"start": 28.24,
+"end": 28.48
+},
+{
+"text": "34",
+"start": 28.48,
+"end": 29.06
+},
+{
+"text": "missiles",
+"start": 29.06,
+"end": 29.44
+},
+{
+"text": "and",
+"start": 29.44,
+"end": 29.7
+},
+{
+"text": "130",
+"start": 29.7,
+"end": 30.44
+},
+{
+"text": "drones,",
+"start": 30.44,
+"end": 30.94
+},
+{
+"text": "but",
+"start": 31.32,
+"end": 31.42
+},
+{
+"text": "23",
+"start": 31.42,
+"end": 31.94
+},
+{
+"text": "locations",
+"start": 31.94,
+"end": 32.54
+},
+{
+"text": "were",
+"start": 32.54,
+"end": 32.76
+},
+{
+"text": "still",
+"start": 32.76,
+"end": 33.04
+},
+{
+"text": "hit,",
+"start": 33.04,
+"end": 33.34
+},
+{
+"text": "mainly",
+"start": 33.68,
+"end": 33.88
+},
+{
+"text": "energy",
+"start": 33.88,
+"end": 34.4
+},
+{
+"text": "targets.",
+"start": 34.4,
+"end": 34.88
+},
+{
+"text": "Then",
+"start": 35.46,
+"end": 35.64
+},
+{
+"text": "Ukraine",
+"start": 35.64,
+"end": 36.28
+},
+{
+"text": "struck",
+"start": 36.28,
+"end": 36.7
+},
+{
+"text": "back.",
+"start": 36.7,
+"end": 37.08
+},
+{
+"text": "It",
+"start": 37.48,
+"end": 37.64
+},
+{
+"text": "says",
+"start": 37.64,
+"end": 37.84
+},
+{
+"text": "it",
+"start": 37.84,
+"end": 38.0
+},
+{
+"text": "hit",
+"start": 38.0,
+"end": 38.12
+},
+{
+"text": "a",
+"start": 38.12,
+"end": 38.26
+},
+{
+"text": "Russian",
+"start": 38.26,
+"end": 38.54
+},
+{
+"text": "plant",
+"start": 38.54,
+"end": 38.84
+},
+{
+"text": "that",
+"start": 38.84,
+"end": 39.02
+},
+{
+"text": "makes",
+"start": 39.02,
+"end": 39.18
+},
+{
+"text": "parts",
+"start": 39.18,
+"end": 39.54
+},
+{
+"text": "for",
+"start": 39.54,
+"end": 39.78
+},
+{
+"text": "Iskander",
+"start": 39.78,
+"end": 40.24
+},
+{
+"text": "missiles.",
+"start": 40.24,
+"end": 40.58
+},
+{
+"text": "But",
+"start": 41.06,
+"end": 41.16
+},
+{
+"text": "that's",
+"start": 41.16,
+"end": 41.44
+},
+{
+"text": "not",
+"start": 41.44,
+"end": 41.58
+},
+{
+"text": "even",
+"start": 41.58,
+"end": 41.78
+},
+{
+"text": "the",
+"start": 41.78,
+"end": 41.94
+},
+{
+"text": "scariest",
+"start": 41.94,
+"end": 42.48
+},
+{
+"text": "part.",
+"start": 42.48,
+"end": 42.72
+},
+{
+"text": "Russia's",
+"start": 43.3,
+"end": 43.64
+},
+{
+"text": "top",
+"start": 43.64,
+"end": 43.84
+},
+{
+"text": "general",
+"start": 43.84,
+"end": 44.18
+},
+{
+"text": "says",
+"start": 44.18,
+"end": 44.46
+},
+{
+"text": "his",
+"start": 44.46,
+"end": 44.72
+},
+{
+"text": "troops",
+"start": 44.72,
+"end": 45.04
+},
+{
+"text": "are",
+"start": 45.04,
+"end": 45.28
+},
+{
+"text": "just",
+"start": 45.28,
+"end": 45.56
+},
+{
+"text": "over",
+"start": 45.56,
+"end": 45.9
+},
+{
+"text": "a",
+"start": 45.9,
+"end": 46.08
+},
+{
+"text": "mile",
+"start": 46.08,
+"end": 46.32
+},
+{
+"text": "from",
+"start": 46.32,
+"end": 46.6
+},
+{
+"text": "Zaporizhzhia,",
+"start": 46.6,
+"end": 47.34
+},
+{
+"text": "a",
+"start": 47.52,
+"end": 47.66
+},
+{
+"text": "city",
+"start": 47.66,
+"end": 47.84
+},
+{
+"text": "of",
+"start": 47.84,
+"end": 48.06
+},
+{
+"text": "700,000,",
+"start": 48.06,
+"end": 49.3
+},
+{
+"text": "and",
+"start": 49.52,
+"end": 49.7
+},
+{
+"text": "he",
+"start": 49.7,
+"end": 49.8
+},
+{
+"text": "plans",
+"start": 49.8,
+"end": 50.06
+},
+{
+"text": "to",
+"start": 50.06,
+"end": 50.28
+},
+{
+"text": "storm",
+"start": 50.28,
+"end": 50.62
+},
+{
+"text": "it",
+"start": 50.62,
+"end": 50.84
+},
+{
+"text": "this",
+"start": 50.84,
+"end": 51.02
+},
+{
+"text": "December.",
+"start": 51.02,
+"end": 51.46
+},
+{
+"text": "Ukraine",
+"start": 52.06,
+"end": 52.36
+},
+{
+"text": "says",
+"start": 52.36,
+"end": 52.64
+},
+{
+"text": "those",
+"start": 52.64,
+"end": 52.92
+},
+{
+"text": "victories",
+"start": 52.92,
+"end": 53.28
+},
+{
+"text": "don't",
+"start": 53.28,
+"end": 53.76
+},
+{
+"text": "exist.",
+"start": 53.76,
+"end": 54.14
+},
+{
+"text": "And",
+"start": 54.14,
+"end": 54.76
+},
+{
+"text": "Ukraine",
+"start": 54.76,
+"end": 55.16
+},
+{
+"text": "could",
+"start": 55.16,
+"end": 55.4
+},
+{
+"text": "lose",
+"start": 55.4,
+"end": 55.66
+},
+{
+"text": "its",
+"start": 55.66,
+"end": 55.86
+},
+{
+"text": "biggest",
+"start": 55.86,
+"end": 56.26
+},
+{
+"text": "ally",
+"start": 56.26,
+"end": 56.8
+},
+{
+"text": "tonight.",
+"start": 56.8,
+"end": 57.58
+},
+{
+"text": "Trump",
+"start": 58.32,
+"end": 58.32
+},
+{
+"text": "says",
+"start": 58.32,
+"end": 58.6
+},
+{
+"text": "if",
+"start": 58.6,
+"end": 58.86
+},
+{
+"text": "Congress",
+"start": 58.86,
+"end": 59.22
+},
+{
+"text": "lets",
+"start": 59.22,
+"end": 59.5
+},
+{
+"text": "the",
+"start": 59.5,
+"end": 59.68
+},
+{
+"text": "government",
+"start": 59.68,
+"end": 59.96
+},
+{
+"text": "shut",
+"start": 59.96,
+"end": 60.28
+},
+{
+"text": "down,",
+"start": 60.28,
+"end": 60.64
+},
+{
+"text": "U.S.",
+"start": 61.0,
+"end": 61.22
+},
+{
+"text": "troops",
+"start": 61.42,
+"end": 61.48
+},
+{
+"text": "will",
+"start": 61.48,
+"end": 61.72
+},
+{
+"text": "be",
+"start": 61.72,
+"end": 61.86
+},
+{
+"text": "moved",
+"start": 61.86,
+"end": 62.16
+},
+{
+"text": "out",
+"start": 62.16,
+"end": 62.4
+},
+{
+"text": "of",
+"start": 62.4,
+"end": 62.56
+},
+{
+"text": "Europe,",
+"start": 62.56,
+"end": 62.84
+},
+{
+"text": "Ukraine",
+"start": 63.38,
+"end": 63.54
+},
+{
+"text": "and",
+"start": 63.54,
+"end": 63.86
+},
+{
+"text": "NATO",
+"start": 63.86,
+"end": 64.2
+},
+{
+"text": "included,",
+"start": 64.2,
+"end": 64.64
+},
+{
+"text": "and",
+"start": 65.02,
+"end": 65.2
+},
+{
+"text": "aid",
+"start": 65.2,
+"end": 65.46
+},
+{
+"text": "to",
+"start": 65.46,
+"end": 65.64
+},
+{
+"text": "Ukraine",
+"start": 65.64,
+"end": 66.08
+},
+{
+"text": "stops.",
+"start": 66.08,
+"end": 66.62
+},
+{
+"text": "The",
+"start": 67.22,
+"end": 67.3
+},
+{
+"text": "House",
+"start": 67.3,
+"end": 67.58
+},
+{
+"text": "passed",
+"start": 67.58,
+"end": 67.88
+},
+{
+"text": "a",
+"start": 67.88,
+"end": 68.12
+},
+{
+"text": "stopgap.",
+"start": 68.12,
+"end": 68.58
+},
+{
+"text": "The",
+"start": 68.94,
+"end": 69.02
+},
+{
+"text": "Senate",
+"start": 69.02,
+"end": 69.26
+},
+{
+"text": "votes",
+"start": 69.26,
+"end": 69.6
+},
+{
+"text": "today.",
+"start": 69.6,
+"end": 70.04
+},
+{
+"text": "Deadline:",
+"start": 70.86,
+"end": 70.86
+},
+{
+"text": "midnight.",
+"start": 71.18,
+"end": 71.58
+},
+{
+"text": "Meanwhile,",
+"start": 72.52,
+"end": 72.52
+},
+{
+"text": "someone",
+"start": 73.02,
+"end": 73.14
+},
+{
+"text": "is",
+"start": 73.14,
+"end": 73.48
+},
+{
+"text": "attacking",
+"start": 73.48,
+"end": 73.9
+},
+{
+"text": "America",
+"start": 73.9,
+"end": 74.52
+},
+{
+"text": "using",
+"start": 74.52,
+"end": 75.16
+},
+{
+"text": "AI.",
+"start": 75.16,
+"end": 75.68
+},
+{
+"text": "Suspected",
+"start": 76.38,
+"end": 76.74
+},
+{
+"text": "AI",
+"start": 76.74,
+"end": 77.18
+},
+{
+"text": "cyberattacks",
+"start": 77.18,
+"end": 77.92
+},
+{
+"text": "have",
+"start": 77.92,
+"end": 78.12
+},
+{
+"text": "hit",
+"start": 78.12,
+"end": 78.28
+},
+{
+"text": "unemployment",
+"start": 78.28,
+"end": 78.84
+},
+{
+"text": "systems",
+"start": 78.84,
+"end": 79.34
+},
+{
+"text": "in",
+"start": 79.34,
+"end": 79.6
+},
+{
+"text": "at",
+"start": 79.6,
+"end": 79.7
+},
+{
+"text": "least",
+"start": 79.7,
+"end": 79.88
+},
+{
+"text": "17",
+"start": 79.88,
+"end": 80.52
+},
+{
+"text": "states",
+"start": 80.52,
+"end": 80.92
+},
+{
+"text": "in",
+"start": 80.92,
+"end": 81.22
+},
+{
+"text": "just",
+"start": 81.22,
+"end": 81.52
+},
+{
+"text": "six",
+"start": 81.52,
+"end": 81.84
+},
+{
+"text": "days.",
+"start": 81.84,
+"end": 82.28
+},
+{
+"text": "Maryland,",
+"start": 82.28,
+"end": 83.06
+},
+{
+"text": "Texas,",
+"start": 83.46,
+"end": 83.64
+},
+{
+"text": "New",
+"start": 83.88,
+"end": 84.04
+},
+{
+"text": "Jersey,",
+"start": 84.04,
+"end": 84.42
+},
+{
+"text": "offline.",
+"start": 84.82,
+"end": 85.16
+},
+{
+"text": "Claims",
+"start": 85.92,
+"end": 85.98
+},
+{
+"text": "are",
+"start": 85.98,
+"end": 86.18
+},
+{
+"text": "being",
+"start": 86.18,
+"end": 86.34
+},
+{
+"text": "filed",
+"start": 86.34,
+"end": 86.68
+},
+{
+"text": "in",
+"start": 86.68,
+"end": 86.92
+},
+{
+"text": "the",
+"start": 86.92,
+"end": 87.02
+},
+{
+"text": "names",
+"start": 87.02,
+"end": 87.24
+},
+{
+"text": "of",
+"start": 87.24,
+"end": 87.44
+},
+{
+"text": "dead",
+"start": 87.44,
+"end": 87.66
+},
+{
+"text": "people.",
+"start": 87.66,
+"end": 88.06
+},
+{
+"text": "And",
+"start": 88.5,
+"end": 88.54
+},
+{
+"text": "it's",
+"start": 88.54,
+"end": 88.72
+},
+{
+"text": "not",
+"start": 88.72,
+"end": 88.86
+},
+{
+"text": "just",
+"start": 88.86,
+"end": 89.06
+},
+{
+"text": "the",
+"start": 89.06,
+"end": 89.26
+},
+{
+"text": "states.",
+"start": 89.26,
+"end": 89.54
+},
+{
+"text": "Even",
+"start": 89.92,
+"end": 90.1
+},
+{
+"text": "the",
+"start": 90.1,
+"end": 90.28
+},
+{
+"text": "FBI",
+"start": 90.28,
+"end": 90.8
+},
+{
+"text": "got",
+"start": 90.8,
+"end": 91.12
+},
+{
+"text": "hit.",
+"start": 91.12,
+"end": 91.36
+},
+{
+"text": "Its",
+"start": 91.76,
+"end": 91.94
+},
+{
+"text": "crime",
+"start": 91.94,
+"end": 92.26
+},
+{
+"text": "database",
+"start": 92.26,
+"end": 92.68
+},
+{
+"text": "holds",
+"start": 92.68,
+"end": 92.98
+},
+{
+"text": "about",
+"start": 92.98,
+"end": 93.24
+},
+{
+"text": "18",
+"start": 93.24,
+"end": 93.78
+},
+{
+"text": "million",
+"start": 93.78,
+"end": 94.12
+},
+{
+"text": "records,",
+"start": 94.12,
+"end": 94.66
+},
+{
+"text": "and",
+"start": 94.98,
+"end": 95.16
+},
+{
+"text": "Congressman",
+"start": 95.16,
+"end": 95.56
+},
+{
+"text": "Jamie",
+"start": 95.56,
+"end": 96.0
+},
+{
+"text": "Raskin",
+"start": 96.0,
+"end": 96.42
+},
+{
+"text": "accuses",
+"start": 96.42,
+"end": 96.96
+},
+{
+"text": "FBI",
+"start": 96.96,
+"end": 97.48
+},
+{
+"text": "Director",
+"start": 97.48,
+"end": 97.86
+},
+{
+"text": "Kash",
+"start": 97.86,
+"end": 98.18
+},
+{
+"text": "Patel",
+"start": 98.18,
+"end": 98.58
+},
+{
+"text": "of",
+"start": 98.58,
+"end": 98.86
+},
+{
+"text": "a",
+"start": 98.86,
+"end": 99.02
+},
+{
+"text": "cover-up.",
+"start": 99.02,
+"end": 99.5
+},
+{
+"text": "The",
+"start": 99.88,
+"end": 100.0
+},
+{
+"text": "FBI",
+"start": 100.0,
+"end": 100.46
+},
+{
+"text": "calls",
+"start": 100.46,
+"end": 100.8
+},
+{
+"text": "that",
+"start": 100.8,
+"end": 101.08
+},
+{
+"text": "nonsense.",
+"start": 101.08,
+"end": 101.58
+},
+{
+"text": "Think",
+"start": 102.28,
+"end": 102.4
+},
+{
+"text": "your",
+"start": 102.4,
+"end": 102.58
+},
+{
+"text": "data",
+"start": 102.58,
+"end": 102.82
+},
+{
+"text": "is",
+"start": 102.82,
+"end": 103.04
+},
+{
+"text": "safe?",
+"start": 103.04,
+"end": 103.3
+},
+{
+"text": "Watch",
+"start": 103.82,
+"end": 103.98
+},
+{
+"text": "this.",
+"start": 103.98,
+"end": 104.38
+},
+{
+"text": "A",
+"start": 104.84,
+"end": 104.98
+},
+{
+"text": "hacker",
+"start": 104.98,
+"end": 105.24
+},
+{
+"text": "says",
+"start": 105.24,
+"end": 105.54
+},
+{
+"text": "he",
+"start": 105.54,
+"end": 105.72
+},
+{
+"text": "broke",
+"start": 105.72,
+"end": 105.92
+},
+{
+"text": "into",
+"start": 105.92,
+"end": 106.18
+},
+{
+"text": "immigration",
+"start": 106.18,
+"end": 106.68
+},
+{
+"text": "systems",
+"start": 106.68,
+"end": 107.18
+},
+{
+"text": "in",
+"start": 107.18,
+"end": 107.46
+},
+{
+"text": "six",
+"start": 107.46,
+"end": 107.8
+},
+{
+"text": "countries",
+"start": 107.8,
+"end": 108.28
+},
+{
+"text": "and",
+"start": 108.28,
+"end": 108.58
+},
+{
+"text": "grabbed",
+"start": 108.58,
+"end": 108.82
+},
+{
+"text": "the",
+"start": 108.82,
+"end": 109.04
+},
+{
+"text": "passport",
+"start": 109.04,
+"end": 109.44
+},
+{
+"text": "data",
+"start": 109.44,
+"end": 109.78
+},
+{
+"text": "of",
+"start": 109.78,
+"end": 110.02
+},
+{
+"text": "millions.",
+"start": 110.02,
+"end": 110.54
+},
+{
+"text": "Prince",
+"start": 111.22,
+"end": 111.52
+},
+{
+"text": "Harry,",
+"start": 111.22,
+"end": 111.56
+},
+{
+"text": "Meghan,",
+"start": 111.86,
+"end": 112.24
+},
+{
+"text": "Bill",
+"start": 112.48,
+"end": 112.72
+},
+{
+"text": "Gates,",
+"start": 112.72,
+"end": 113.08
+},
+{
+"text": "Emmanuel",
+"start": 113.44,
+"end": 113.76
+},
+{
+"text": "Macron.",
+"start": 113.76,
+"end": 114.22
+},
+{
+"text": "AP",
+"start": 114.74,
+"end": 115.02
+},
+{
+"text": "hasn't",
+"start": 115.02,
+"end": 115.46
+},
+{
+"text": "verified",
+"start": 115.46,
+"end": 115.84
+},
+{
+"text": "the",
+"start": 115.84,
+"end": 116.06
+},
+{
+"text": "images,",
+"start": 116.06,
+"end": 116.4
+},
+{
+"text": "but",
+"start": 116.58,
+"end": 116.76
+},
+{
+"text": "Britain",
+"start": 116.76,
+"end": 117.02
+},
+{
+"text": "is",
+"start": 117.02,
+"end": 117.3
+},
+{
+"text": "urgently",
+"start": 117.3,
+"end": 117.8
+},
+{
+"text": "investigating.",
+"start": 117.8,
+"end": 118.5
+},
+{
+"text": "And",
+"start": 119.04,
+"end": 119.16
+},
+{
+"text": "the",
+"start": 119.16,
+"end": 119.26
+},
+{
+"text": "part",
+"start": 119.26,
+"end": 119.46
+},
+{
+"text": "nobody's",
+"start": 119.46,
+"end": 120.06
+},
+{
+"text": "talking",
+"start": 120.06,
+"end": 120.36
+},
+{
+"text": "about:",
+"start": 120.36,
+"end": 120.7
+},
+{
+"text": "He",
+"start": 121.0,
+"end": 121.26
+},
+{
+"text": "says",
+"start": 121.26,
+"end": 121.48
+},
+{
+"text": "he",
+"start": 121.48,
+"end": 121.68
+},
+{
+"text": "reported",
+"start": 121.68,
+"end": 122.08
+},
+{
+"text": "the",
+"start": 122.08,
+"end": 122.3
+},
+{
+"text": "flaws",
+"start": 122.3,
+"end": 122.56
+},
+{
+"text": "a",
+"start": 122.56,
+"end": 122.84
+},
+{
+"text": "year",
+"start": 122.84,
+"end": 123.14
+},
+{
+"text": "ago.",
+"start": 123.14,
+"end": 123.52
+},
+{
+"text": "In",
+"start": 123.92,
+"end": 124.02
+},
+{
+"text": "Australia,",
+"start": 124.02,
+"end": 124.52
+},
+{
+"text": "Woolworths",
+"start": 124.94,
+"end": 125.46
+},
+{
+"text": "shut",
+"start": 125.46,
+"end": 125.6
+},
+{
+"text": "its",
+"start": 125.6,
+"end": 125.76
+},
+{
+"text": "online",
+"start": 125.76,
+"end": 126.18
+},
+{
+"text": "shop",
+"start": 126.18,
+"end": 126.56
+},
+{
+"text": "after",
+"start": 126.56,
+"end": 126.86
+},
+{
+"text": "a",
+"start": 126.86,
+"end": 127.42
+},
+{
+"text": "criminal",
+"start": 127.42,
+"end": 127.42
+},
+{
+"text": "cyber attack,",
+"start": 127.42,
+"end": 128.12
+},
+{
+"text": "and",
+"start": 128.42,
+"end": 128.6
+},
+{
+"text": "David",
+"start": 128.6,
+"end": 128.88
+},
+{
+"text": "Jones",
+"start": 128.88,
+"end": 129.2
+},
+{
+"text": "confirmed",
+"start": 129.2,
+"end": 129.82
+},
+{
+"text": "customer",
+"start": 129.82,
+"end": 130.26
+},
+{
+"text": "data",
+"start": 130.26,
+"end": 130.62
+},
+{
+"text": "was",
+"start": 130.62,
+"end": 130.84
+},
+{
+"text": "breached.",
+"start": 130.84,
+"end": 131.18
+},
+{
+"text": "And",
+"start": 131.64,
+"end": 131.76
+},
+{
+"text": "in",
+"start": 131.76,
+"end": 131.9
+},
+{
+"text": "Iran,",
+"start": 131.9,
+"end": 132.26
+},
+{
+"text": "the",
+"start": 132.62,
+"end": 132.66
+},
+{
+"text": "war",
+"start": 132.66,
+"end": 132.98
+},
+{
+"text": "is",
+"start": 132.98,
+"end": 133.24
+},
+{
+"text": "biting.",
+"start": 133.24,
+"end": 133.64
+},
+{
+"text": "Schools",
+"start": 134.22,
+"end": 134.38
+},
+{
+"text": "and",
+"start": 134.38,
+"end": 134.62
+},
+{
+"text": "universities",
+"start": 134.62,
+"end": 135.08
+},
+{
+"text": "are",
+"start": 135.08,
+"end": 135.42
+},
+{
+"text": "shut",
+"start": 135.42,
+"end": 135.72
+},
+{
+"text": "in",
+"start": 135.72,
+"end": 135.92
+},
+{
+"text": "five",
+"start": 135.92,
+"end": 136.28
+},
+{
+"text": "provinces",
+"start": 136.28,
+"end": 136.74
+},
+{
+"text": "to",
+"start": 136.74,
+"end": 137.12
+},
+{
+"text": "save",
+"start": 137.12,
+"end": 137.36
+},
+{
+"text": "energy.",
+"start": 137.36,
+"end": 137.78
+},
+{
+"text": "Marco",
+"start": 137.78,
+"end": 138.46
+},
+{
+"text": "Rubio's",
+"start": 138.46,
+"end": 139.0
+},
+{
+"text": "verdict:",
+"start": 139.0,
+"end": 139.26
+},
+{
+"text": "They're",
+"start": 139.82,
+"end": 139.9
+},
+{
+"text": "hurting",
+"start": 139.9,
+"end": 140.2
+},
+{
+"text": "and",
+"start": 140.2,
+"end": 140.62
+},
+{
+"text": "they're",
+"start": 140.62,
+"end": 140.78
+},
+{
+"text": "paying",
+"start": 140.78,
+"end": 140.98
+},
+{
+"text": "a",
+"start": 140.98,
+"end": 141.2
+},
+{
+"text": "price.",
+"start": 141.2,
+"end": 141.54
+},
+{
+"text": "Missiles,",
+"start": 142.18,
+"end": 142.44
+},
+{
+"text": "hackers,",
+"start": 142.7,
+"end": 142.9
+},
+{
+"text": "and",
+"start": 143.2,
+"end": 143.24
+},
+{
+"text": "a",
+"start": 143.24,
+"end": 143.36
+},
+{
+"text": "midnight",
+"start": 143.36,
+"end": 143.74
+},
+{
+"text": "deadline.",
+"start": 143.74,
+"end": 144.24
+},
+{
+"text": "Is",
+"start": 144.74,
+"end": 144.84
+},
+{
+"text": "this",
+"start": 144.84,
+"end": 145.1
+},
+{
+"text": "how",
+"start": 145.1,
+"end": 145.3
+},
+{
+"text": "World",
+"start": 145.3,
+"end": 145.52
+},
+{
+"text": "War",
+"start": 145.52,
+"end": 145.74
+},
+{
+"text": "Three",
+"start": 145.74,
+"end": 146.0
+},
+{
+"text": "starts?",
+"start": 146.0,
+"end": 146.4
+},
+{
+"text": "Tell",
+"start": 146.94,
+"end": 147.08
+},
+{
+"text": "me",
+"start": 147.08,
+"end": 147.2
+},
+{
+"text": "in",
+"start": 147.2,
+"end": 147.32
+},
+{
+"text": "the",
+"start": 147.32,
+"end": 147.42
+},
+{
+"text": "comments",
+"start": 147.42,
+"end": 147.72
+},
+{
+"text": "and",
+"start": 147.72,
+"end": 148.12
+},
+{
+"text": "follow",
+"start": 148.12,
+"end": 148.48
+},
+{
+"text": "DeSanta",
+"start": 148.48,
+"end": 148.94
+},
+{
+"text": "News.",
+"start": 148.94,
+"end": 149.22
+}
+]

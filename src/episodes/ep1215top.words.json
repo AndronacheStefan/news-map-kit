@@ -1,0 +1,857 @@
+[
+{
+"text": "World",
+"start": 0.0,
+"end": 0.32
+},
+{
+"text": "War",
+"start": 0.32,
+"end": 0.54
+},
+{
+"text": "III",
+"start": 0.54,
+"end": 0.96
+},
+{
+"text": "may",
+"start": 0.96,
+"end": 1.24
+},
+{
+"text": "be",
+"start": 1.24,
+"end": 1.46
+},
+{
+"text": "closer",
+"start": 1.46,
+"end": 1.78
+},
+{
+"text": "than",
+"start": 1.78,
+"end": 2.08
+},
+{
+"text": "you",
+"start": 2.08,
+"end": 2.2
+},
+{
+"text": "think,",
+"start": 2.2,
+"end": 2.56
+},
+{
+"text": "and",
+"start": 2.92,
+"end": 3.06
+},
+{
+"text": "most",
+"start": 3.06,
+"end": 3.26
+},
+{
+"text": "people",
+"start": 3.26,
+"end": 3.6
+},
+{
+"text": "haven't",
+"start": 3.6,
+"end": 4.0
+},
+{
+"text": "even",
+"start": 4.0,
+"end": 4.22
+},
+{
+"text": "noticed.",
+"start": 4.22,
+"end": 4.6
+},
+{
+"text": "In",
+"start": 5.3,
+"end": 5.38
+},
+{
+"text": "the",
+"start": 5.38,
+"end": 5.48
+},
+{
+"text": "last",
+"start": 5.48,
+"end": 5.74
+},
+{
+"text": "48",
+"start": 5.74,
+"end": 6.22
+},
+{
+"text": "hours,",
+"start": 6.22,
+"end": 6.68
+},
+{
+"text": "hackers",
+"start": 7.04,
+"end": 7.22
+},
+{
+"text": "reportedly",
+"start": 7.22,
+"end": 7.96
+},
+{
+"text": "breached",
+"start": 7.96,
+"end": 8.36
+},
+{
+"text": "America's",
+"start": 8.36,
+"end": 9.08
+},
+{
+"text": "nuclear",
+"start": 9.08,
+"end": 9.42
+},
+{
+"text": "weapons",
+"start": 9.42,
+"end": 9.86
+},
+{
+"text": "site.",
+"start": 9.86,
+"end": 10.26
+},
+{
+"text": "A",
+"start": 10.68,
+"end": 10.84
+},
+{
+"text": "ballistic",
+"start": 10.84,
+"end": 11.14
+},
+{
+"text": "missile",
+"start": 11.14,
+"end": 11.64
+},
+{
+"text": "was",
+"start": 11.64,
+"end": 11.84
+},
+{
+"text": "fired",
+"start": 11.84,
+"end": 12.2
+},
+{
+"text": "at",
+"start": 12.2,
+"end": 12.4
+},
+{
+"text": "the",
+"start": 12.4,
+"end": 12.54
+},
+{
+"text": "Saudi",
+"start": 12.54,
+"end": 12.78
+},
+{
+"text": "capital,",
+"start": 12.78,
+"end": 13.3
+},
+{
+"text": "and",
+"start": 13.68,
+"end": 13.84
+},
+{
+"text": "Britain's",
+"start": 13.84,
+"end": 14.32
+},
+{
+"text": "top",
+"start": 14.32,
+"end": 14.56
+},
+{
+"text": "military",
+"start": 14.56,
+"end": 14.98
+},
+{
+"text": "chief",
+"start": 14.98,
+"end": 15.44
+},
+{
+"text": "warned",
+"start": 15.44,
+"end": 15.8
+},
+{
+"text": "that",
+"start": 15.8,
+"end": 16.02
+},
+{
+"text": "four",
+"start": 16.02,
+"end": 16.4
+},
+{
+"text": "countries",
+"start": 16.4,
+"end": 16.9
+},
+{
+"text": "could",
+"start": 16.9,
+"end": 17.1
+},
+{
+"text": "all",
+"start": 17.1,
+"end": 17.46
+},
+{
+"text": "move",
+"start": 17.46,
+"end": 17.76
+},
+{
+"text": "at",
+"start": 17.76,
+"end": 17.94
+},
+{
+"text": "the",
+"start": 17.94,
+"end": 18.1
+},
+{
+"text": "same",
+"start": 18.1,
+"end": 18.34
+},
+{
+"text": "time.",
+"start": 18.34,
+"end": 18.88
+},
+{
+"text": "It",
+"start": 19.44,
+"end": 19.62
+},
+{
+"text": "started",
+"start": 19.62,
+"end": 19.96
+},
+{
+"text": "with",
+"start": 19.96,
+"end": 20.26
+},
+{
+"text": "two",
+"start": 20.26,
+"end": 20.62
+},
+{
+"text": "hackers",
+"start": 20.62,
+"end": 21.04
+},
+{
+"text": "using",
+"start": 21.04,
+"end": 21.48
+},
+{
+"text": "AI.",
+"start": 21.48,
+"end": 21.9
+},
+{
+"text": "Their",
+"start": 22.52,
+"end": 22.68
+},
+{
+"text": "own",
+"start": 22.68,
+"end": 22.98
+},
+{
+"text": "logs",
+"start": 22.98,
+"end": 23.3
+},
+{
+"text": "list",
+"start": 23.3,
+"end": 23.6
+},
+{
+"text": "nearly",
+"start": 23.6,
+"end": 24.0
+},
+{
+"text": "80",
+"start": 24.0,
+"end": 24.46
+},
+{
+"text": "U.S.",
+"start": 24.46,
+"end": 24.92
+},
+{
+"text": "agencies.",
+"start": 24.95,
+"end": 25.3
+},
+{
+"text": "NASA,",
+"start": 25.34,
+"end": 26.3
+},
+{
+"text": "the",
+"start": 26.58,
+"end": 26.68
+},
+{
+"text": "Oak",
+"start": 26.68,
+"end": 26.88
+},
+{
+"text": "Ridge",
+"start": 26.88,
+"end": 27.14
+},
+{
+"text": "nuclear",
+"start": 27.14,
+"end": 27.52
+},
+{
+"text": "lab,",
+"start": 27.52,
+"end": 27.9
+},
+{
+"text": "and",
+"start": 28.2,
+"end": 28.3
+},
+{
+"text": "the",
+"start": 28.3,
+"end": 28.4
+},
+{
+"text": "Nevada",
+"start": 28.4,
+"end": 28.72
+},
+{
+"text": "site",
+"start": 28.72,
+"end": 29.06
+},
+{
+"text": "where",
+"start": 29.06,
+"end": 29.28
+},
+{
+"text": "America",
+"start": 29.28,
+"end": 29.68
+},
+{
+"text": "tested",
+"start": 29.68,
+"end": 30.1
+},
+{
+"text": "its",
+"start": 30.1,
+"end": 30.36
+},
+{
+"text": "nuclear",
+"start": 30.36,
+"end": 30.76
+},
+{
+"text": "bombs.",
+"start": 30.76,
+"end": 31.26
+},
+{
+"text": "But",
+"start": 31.78,
+"end": 31.86
+},
+{
+"text": "that's",
+"start": 31.86,
+"end": 32.18
+},
+{
+"text": "not",
+"start": 32.18,
+"end": 32.3
+},
+{
+"text": "even",
+"start": 32.3,
+"end": 32.5
+},
+{
+"text": "the",
+"start": 32.5,
+"end": 32.68
+},
+{
+"text": "scariest",
+"start": 32.68,
+"end": 33.22
+},
+{
+"text": "part.",
+"start": 33.22,
+"end": 33.52
+},
+{
+"text": "Britain's",
+"start": 34.46,
+"end": 34.7
+},
+{
+"text": "armed",
+"start": 34.7,
+"end": 34.9
+},
+{
+"text": "forces",
+"start": 34.9,
+"end": 35.32
+},
+{
+"text": "chief",
+"start": 35.32,
+"end": 35.64
+},
+{
+"text": "says",
+"start": 35.64,
+"end": 35.92
+},
+{
+"text": "Russia",
+"start": 35.92,
+"end": 36.3
+},
+{
+"text": "is",
+"start": 36.3,
+"end": 36.6
+},
+{
+"text": "giving",
+"start": 36.6,
+"end": 36.84
+},
+{
+"text": "Iran",
+"start": 36.84,
+"end": 37.28
+},
+{
+"text": "intelligence",
+"start": 37.28,
+"end": 37.96
+},
+{
+"text": "for",
+"start": 37.96,
+"end": 38.32
+},
+{
+"text": "its",
+"start": 38.32,
+"end": 38.46
+},
+{
+"text": "ballistic",
+"start": 38.46,
+"end": 38.88
+},
+{
+"text": "missiles.",
+"start": 38.88,
+"end": 39.34
+},
+{
+"text": "Iran",
+"start": 39.96,
+"end": 40.22
+},
+{
+"text": "handed",
+"start": 40.22,
+"end": 40.6
+},
+{
+"text": "Moscow",
+"start": 40.6,
+"end": 41.14
+},
+{
+"text": "its",
+"start": 41.14,
+"end": 41.46
+},
+{
+"text": "drone",
+"start": 41.46,
+"end": 41.8
+},
+{
+"text": "blueprints.",
+"start": 41.8,
+"end": 42.36
+},
+{
+"text": "China",
+"start": 42.88,
+"end": 43.1
+},
+{
+"text": "supplies",
+"start": 43.1,
+"end": 43.56
+},
+{
+"text": "the",
+"start": 43.56,
+"end": 43.78
+},
+{
+"text": "parts.",
+"start": 43.78,
+"end": 44.08
+},
+{
+"text": "And",
+"start": 44.52,
+"end": 44.7
+},
+{
+"text": "North",
+"start": 44.7,
+"end": 44.94
+},
+{
+"text": "Korea",
+"start": 44.94,
+"end": 45.36
+},
+{
+"text": "has",
+"start": 45.36,
+"end": 45.64
+},
+{
+"text": "sent",
+"start": 45.64,
+"end": 45.86
+},
+{
+"text": "an",
+"start": 45.86,
+"end": 46.0
+},
+{
+"text": "estimated",
+"start": 46.0,
+"end": 46.5
+},
+{
+"text": "16,000",
+"start": 46.5,
+"end": 47.9
+},
+{
+"text": "troops.",
+"start": 47.9,
+"end": 48.3
+},
+{
+"text": "Then,",
+"start": 49.08,
+"end": 49.38
+},
+{
+"text": "Riyadh.",
+"start": 49.86,
+"end": 49.98
+},
+{
+"text": "A",
+"start": 50.58,
+"end": 50.8
+},
+{
+"text": "loud",
+"start": 50.8,
+"end": 51.08
+},
+{
+"text": "boom",
+"start": 51.08,
+"end": 51.52
+},
+{
+"text": "woke",
+"start": 51.52,
+"end": 51.86
+},
+{
+"text": "the",
+"start": 51.86,
+"end": 52.1
+},
+{
+"text": "Saudi",
+"start": 52.1,
+"end": 52.36
+},
+{
+"text": "capital.",
+"start": 52.36,
+"end": 52.82
+},
+{
+"text": "The",
+"start": 52.82,
+"end": 53.34
+},
+{
+"text": "coalition",
+"start": 53.34,
+"end": 53.72
+},
+{
+"text": "says",
+"start": 53.72,
+"end": 54.12
+},
+{
+"text": "it",
+"start": 54.12,
+"end": 54.28
+},
+{
+"text": "destroyed",
+"start": 54.28,
+"end": 54.68
+},
+{
+"text": "a",
+"start": 54.68,
+"end": 54.92
+},
+{
+"text": "Houthi",
+"start": 54.92,
+"end": 55.3
+},
+{
+"text": "ballistic",
+"start": 55.3,
+"end": 55.64
+},
+{
+"text": "missile",
+"start": 55.64,
+"end": 56.1
+},
+{
+"text": "fired",
+"start": 56.1,
+"end": 56.48
+},
+{
+"text": "at",
+"start": 56.48,
+"end": 56.64
+},
+{
+"text": "the",
+"start": 56.64,
+"end": 56.78
+},
+{
+"text": "city.",
+"start": 56.78,
+"end": 57.08
+},
+{
+"text": "Ambulances",
+"start": 57.64,
+"end": 58.02
+},
+{
+"text": "were",
+"start": 58.02,
+"end": 58.28
+},
+{
+"text": "seen",
+"start": 58.28,
+"end": 58.54
+},
+{
+"text": "in",
+"start": 58.54,
+"end": 58.72
+},
+{
+"text": "the",
+"start": 58.72,
+"end": 58.84
+},
+{
+"text": "city",
+"start": 58.84,
+"end": 59.04
+},
+{
+"text": "center.",
+"start": 59.04,
+"end": 59.46
+},
+{
+"text": "Hackers,",
+"start": 60.3,
+"end": 60.64
+},
+{
+"text": "missiles,",
+"start": 60.94,
+"end": 61.16
+},
+{
+"text": "and",
+"start": 61.58,
+"end": 61.6
+},
+{
+"text": "four",
+"start": 61.6,
+"end": 61.96
+},
+{
+"text": "countries",
+"start": 61.96,
+"end": 62.44
+},
+{
+"text": "moving",
+"start": 62.44,
+"end": 62.82
+},
+{
+"text": "together.",
+"start": 62.82,
+"end": 63.3
+},
+{
+"text": "Is",
+"start": 63.88,
+"end": 64.0
+},
+{
+"text": "this",
+"start": 64.0,
+"end": 64.2
+},
+{
+"text": "how",
+"start": 64.2,
+"end": 64.42
+},
+{
+"text": "World",
+"start": 64.42,
+"end": 64.66
+},
+{
+"text": "War",
+"start": 64.66,
+"end": 64.88
+},
+{
+"text": "III",
+"start": 64.88,
+"end": 65.18
+},
+{
+"text": "starts?",
+"start": 65.18,
+"end": 65.52
+},
+{
+"text": "Tell",
+"start": 66.18,
+"end": 66.28
+},
+{
+"text": "me",
+"start": 66.28,
+"end": 66.4
+},
+{
+"text": "in",
+"start": 66.4,
+"end": 66.48
+},
+{
+"text": "the",
+"start": 66.48,
+"end": 66.58
+},
+{
+"text": "comments.",
+"start": 66.58,
+"end": 66.86
+}
+]
